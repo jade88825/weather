@@ -1,0 +1,5 @@
+true_pred,cloudy,sunny,rainy,snowy
+cloudy,151,25,20,4
+sunny,25,166,6,3
+rainy,25,6,156,13
+snowy,13,9,14,164
